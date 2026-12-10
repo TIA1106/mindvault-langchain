@@ -1,4 +1,3 @@
-
 # Import BaseModel to define a Pydantic schema
 from pydantic import BaseModel
 
