@@ -228,3 +228,7 @@ chroma_citations_db/
 mindvault_pdf_db/
 mindvault_multi_pdf_db/
 mindvault_memory.db
+
+# MindVault local data
+mindvault_knowledge_db/
+mindvault.db
