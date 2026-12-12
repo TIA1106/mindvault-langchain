@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MindVault / LangChain generated databases
+chroma_db/
+chroma_citations_db/
+mindvault_pdf_db/
+mindvault_multi_pdf_db/
+mindvault_memory.db
