@@ -1,4 +1,4 @@
-# Exercise 36: Agent Conversation History using InMemorySaver
+# Exercise 36: Agent Conversation History using InMemorySaver but memory disappears once python program closed as stored in ram of device
 
 # Import tool decorator
 from langchain_core.tools import tool
