@@ -1,7 +1,6 @@
 from langchain_core.tools import tool
 from langchain_ollama import ChatOllama
 from langchain.agents import create_agent
-
 @tool
 def addition(a: int, b: int) -> int:
     """Add two numbers."""
