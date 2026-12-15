@@ -39,6 +39,8 @@ builder.add_edge("uppercase_text","count_words")
 
 graph=builder.compile()
 
+# Run the graph using streaming
+# stream() yields an update whenever a node completes.
 for chunk in graph.stream(
     {"text": "   hello langgraph world   ", "word_count": 0}
 ):
