@@ -95,7 +95,7 @@ def optimize_post(state: LinkedInState):
     
 def should_continue(state: LinkedInState):
 
-    if state["score"] >= 8:
+    if state["score"] >= 10:
         return "end"
 
     return "improve"
